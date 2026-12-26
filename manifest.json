@@ -1,0 +1,57 @@
+{
+  "dataset": "TON_IoT (train_test_network.csv)",
+  "source": "https://research.unsw.edu.au/projects/toniot-datasets",
+  "license": "CC BY 4.0 (UNSW Canberra)",
+  "sha256": "26ddc513552de36de6428b2e578efaed2b57504c716dfba847cc0109a64e1974",
+  "raw_rows": 211043,
+  "deduplicated_rows": 190474,
+  "features_used": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "src_port",
+    "dst_port",
+    "proto",
+    "service",
+    "conn_state"
+  ],
+  "robust_features": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "dst_port",
+    "proto",
+    "service",
+    "conn_state"
+  ],
+  "known_devices": [
+    "192.168.1.30",
+    "192.168.1.31",
+    "192.168.1.32",
+    "192.168.1.193",
+    "192.168.1.152",
+    "192.168.1.33"
+  ],
+  "unknown_devices": [
+    "192.168.1.37",
+    "192.168.1.195"
+  ],
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "hardware": "Intel64 Family 6 Model 69 Stepping 1, GenuineIntel",
+  "python_version": "3.10.11",
+  "lightgbm_version": "4.7.0"
+}

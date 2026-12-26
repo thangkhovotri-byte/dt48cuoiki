@@ -1,0 +1,14 @@
+{
+  "base_f1_clean": "0.9398 ± 0.0028",
+  "base_f1_drift": "0.2873 ± 0.0230",
+  "base_drift_drop": "0.6525 ± 0.0240",
+  "base_unk_auroc": "0.3356 ± 0.0045",
+  "base_train_s": "9.4804 ± 4.4988",
+  "base_infer_ms_1k": "95.1921 ± 41.9655",
+  "rob_f1_clean": "0.8405 ± 0.0002",
+  "rob_f1_drift": "0.8090 ± 0.0093",
+  "rob_drift_drop": "0.0315 ± 0.0092",
+  "rob_unk_ood_auroc": "0.6559 ± 0.0066",
+  "rob_train_s": "19.0524 ± 3.1774",
+  "rob_infer_ms_1k": "166.1220 ± 46.2529"
+}
